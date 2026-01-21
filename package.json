@@ -1,0 +1,13 @@
+{
+  "name": "course-edu-monorepo",
+  "version": "1.0.0",
+  "description": "Course Education System",
+  "scripts": {
+    "server": "cd server && npx nodemon index.js",
+    "client": "cd client && npx expo start -c",
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"bgBlue.bold,bgMagenta.bold\" \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
